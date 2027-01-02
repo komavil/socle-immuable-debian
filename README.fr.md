@@ -1,5 +1,7 @@
 # socle-immuable-debian
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 *[English version](README.md)*
 
 Le système Debian 13 placé sous toutes les appliances serveur k\*. Il est en lecture seule, signé, et vérifié à chaque
