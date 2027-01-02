@@ -1,5 +1,7 @@
 # socle-immuable-debian
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 *[Version française](README.fr.md)*
 
 The Debian 13 system under all the k\* server appliances. It is read-only, signed, and checked at every start.
